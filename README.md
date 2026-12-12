@@ -10,6 +10,14 @@ An AI chat assistant that automatically handles incoming messages, finds contact
 
 3- Performs tasks like: Looking up contact addresses in the database, creating calendar events and finally sending emails.
 
+### Workflow preview
+
+![Create Event workflow](Create%20Event.png)
+
+### Chat demonstration
+
+![Create Event chat demonstration](Create%20Event-2.png)
+
 ## Customer Support Projects
 
 An AI-powered workflow designed to automatically handle customer inquiries via email in a sales context. The system generates context-aware responses based on internal guidelines and documents, such as delivery, privacy, and sales policies.
@@ -22,6 +30,10 @@ An AI-powered workflow designed to automatically handle customer inquiries via e
 
 3- AI-Powered Workflow: Integrates LLMs, Retrieval-Augmented Generation (RAG), chunking, and embedding models for smarter responses.
 
+
+### Workflow preview
+
+![Customer Support email workflow](Customer%20Support%20-%20Reply%20to%20Emails.png)
 
 ### Invoice Processing Project
 
@@ -36,6 +48,10 @@ This workflow for automatically processing incoming invoices and extracting stru
 3- Database Updates: Updates a central Excel sheet with structured invoice information.
 
 4- Automated Notifications: Sends email summaries and confirmation messages after data processing.
+
+### Workflow preview
+
+![Invoice Processing workflow](Invoice%20Processing.png)
 
 ## Routing Agent Project
 
@@ -52,3 +68,7 @@ An automated system that processes incoming emails, classifies them, and sends t
 4- Agents decide and respond automatically, via email or Telegram.
 
 5- AI assists with drafting responses and decision-making when needed.
+
+### Workflow preview
+
+![Routing Agent workflow](Routing%20Agent.png)
